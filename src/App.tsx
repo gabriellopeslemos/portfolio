@@ -12,7 +12,6 @@ import {
   GraduationCap,
   Lock,
   Mail,
-  MapPin,
   ShieldCheck,
   TrainFront,
 } from 'lucide-react'
@@ -142,7 +141,7 @@ export default function App() {
       {loading && <Loading onDone={finishLoading} />}
 
       <header className={`topbar ${scrolled ? 'scrolled' : ''}`}>
-        <a href="#about" className="logo" aria-label="Gabriel Lopes Lemos">
+        <a href="#about" className="logo" aria-label="Gabriel Lemos">
           GL
         </a>
         <nav aria-label="Main">
@@ -164,15 +163,11 @@ export default function App() {
           <Scene />
           <div className="hero-content">
             <h1 className="name">
-              <span>Gabriel</span>
-              <span>Lopes Lemos</span>
+              Gabriel Lemos
             </h1>
             <p className="role">{ui.hero.role}</p>
             <p className="tagline">
               {ui.hero.tagline} <span className="pink">//</span>
-            </p>
-            <p className="location">
-              <MapPin size={16} /> {ui.hero.location}
             </p>
             <div className="cta">
               <a href="#projects" className="btn-primary">
@@ -400,7 +395,7 @@ export default function App() {
       <footer className="footer">
         <span className="logo small-logo">GL</span>
         <p>
-          © {new Date().getFullYear()} Gabriel Lopes Lemos · {ui.footer.made}
+          © {new Date().getFullYear()} Gabriel Lemos · {ui.footer.made}
         </p>
       </footer>
     </>

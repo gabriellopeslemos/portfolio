@@ -21,8 +21,7 @@ export const ui = {
   },
   hero: {
     role: 'Software Developer',
-    tagline: 'Building scalable solutions, one line of code at a time.',
-    location: 'Rio de Janeiro, Brazil · open to relocation',
+    tagline: 'Building secure and scalable solutions.',
     explore: 'Explore my projects',
     cv: 'Download CV',
   },
