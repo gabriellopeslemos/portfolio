@@ -80,6 +80,7 @@ export type Project = {
   repo?: string
   live?: string
   isPrivate?: boolean
+  shot?: string
   year: string
 }
 
@@ -91,13 +92,15 @@ export const projects: Project[] = [
     desc: 'Scheduling app for a medical practice: slot generation, double-booking prevented at the database level, reminders and LGPD-aware patient data.',
     tags: ['React', 'FastAPI', 'SQL'],
     repo: 'https://github.com/gabriellopeslemos/mulherViva',
+    shot: 'mulherviva-1.jpg',
   },
   {
     name: 'De Felice Lab Website',
     art: 'flask',
     year: '2026',
     desc: "Bilingual (EN/PT) site for a Queen's University research lab, with ORCID-powered publications, built to WCAG 2.1 AA.",
-    tags: ['Astro', 'TypeScript', 'i18n'],
+    tags: ['HTML', 'CSS', 'JavaScript', 'i18n'],
+    shot: 'defelice-1.jpg',
     repo: 'https://github.com/gabriellopeslemos/deFeliceLab',
   },
   {
@@ -107,6 +110,7 @@ export const projects: Project[] = [
     desc: 'A 3D FPS survival game in a post-apocalyptic world, defended from a moving train.',
     tags: ['Godot', 'GDScript', 'Blender'],
     isPrivate: true,
+    shot: 'zombietrain-1.jpg',
   },
   {
     name: 'Security Log Analyzer',
@@ -115,6 +119,7 @@ export const projects: Project[] = [
     desc: 'Detects SSH brute-force patterns by IP, with severity classification and cooldowns to prevent alert fatigue.',
     tags: ['Python', 'Security'],
     repo: 'https://github.com/gabriellopeslemos/logAnalyzer',
+    shot: 'loganalyzer-1.jpg',
   },
   {
     name: 'UniversitarIA',
@@ -132,6 +137,7 @@ export const projects: Project[] = [
     tags: ['TypeScript', 'React'],
     repo: 'https://github.com/gabriellopeslemos/buildSentence',
     live: 'https://build-sentence.vercel.app/',
+    shot: 'buildsentence-1.jpg',
   },
 ]
 

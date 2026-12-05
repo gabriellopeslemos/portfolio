@@ -224,9 +224,20 @@ export default function App() {
               const href = p.live ?? p.repo
               return (
                 <article key={p.name} className={`card reveal ${artTheme[p.art]}`}>
-                  <div className="card-art">
-                    <div className="grid" />
-                    <Icon className="art-icon" strokeWidth={1.4} />
+                  <div className={`card-art ${p.shot ? 'has-shot' : ''}`}>
+                    {p.shot ? (
+                      <img
+                        className="shot"
+                        src={`${import.meta.env.BASE_URL}shots/${p.shot}`}
+                        alt={`Screenshot of ${p.name}`}
+                        loading="lazy"
+                      />
+                    ) : (
+                      <>
+                        <div className="grid" />
+                        <Icon className="art-icon" strokeWidth={1.4} />
+                      </>
+                    )}
                     <span className="year">{p.year}</span>
                   </div>
                   <div className="card-body">
