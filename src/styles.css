@@ -10,7 +10,7 @@
   --text: #fbefff;
   --muted: #c9b3dc;
   --palm: #14071f;
-  --display: 'Bowlby One', 'Arial Black', sans-serif;
+  --display: 'Pricedown Bl', 'Bowlby One', 'Arial Black', sans-serif;
   --script: 'Kaushan Script', cursive;
   --hud: 'Rajdhani', 'Inter', sans-serif;
   --body: 'Inter', system-ui, sans-serif;
@@ -179,24 +179,6 @@ button {
   align-items: center;
   gap: 0.8rem;
 }
-.lang {
-  display: flex;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  overflow: hidden;
-}
-.lang button {
-  background: transparent;
-  color: var(--muted);
-  border: 0;
-  padding: 0.35rem 0.7rem;
-  font-family: var(--hud);
-  font-weight: 700;
-}
-.lang button.on {
-  background: var(--pink);
-  color: #fff;
-}
 
 /* ---------- buttons ---------- */
 .btn-primary,
@@ -269,14 +251,13 @@ button {
   margin: 0;
   font-family: var(--display);
   font-weight: 400;
-  font-size: clamp(2.8rem, 8vw, 6.2rem);
-  line-height: 0.95;
-  letter-spacing: -0.01em;
+  font-size: clamp(3.4rem, 10vw, 7.6rem);
+  line-height: 0.88;
+  letter-spacing: 0.01em;
   color: #fff;
-  -webkit-text-stroke: 3px #120720;
+  -webkit-text-stroke: 4px #120720;
   paint-order: stroke fill;
   text-shadow: 5px 6px 0 #120720, 0 0 40px rgba(255, 63, 164, 0.35);
-  text-transform: uppercase;
 }
 .name span {
   display: block;
